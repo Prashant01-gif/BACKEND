@@ -97,5 +97,3 @@ route.patch("/userDetails", jwtAuthMiddleWare, async (req, res) => {
 });
 
 module.exports = route;
-
-
